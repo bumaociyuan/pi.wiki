@@ -2,5 +2,8 @@
 [分享一个用树莓派+SS+ChinaDNS+bandwagon 做网关的帖子](http://blog.csdn.net/lostgdi/article/details/42643645)
 
 # Download
+[树莓派做下载机，Aria2！](http://shumeipai.nxez.com/2014/07/01/raspberry-pi-do-download-machine-aria2.html)
+[用树莓派搭建BT下载服务器](http://shumeipai.nxez.com/2013/09/08/raspberry-pi-bt-download-servers.html)
 
 # MediaCenter
+[用树莓派建立家庭媒体中心](http://shumeipai.nxez.com/2013/09/11/family-media-center.html)
