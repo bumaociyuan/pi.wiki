@@ -4,7 +4,7 @@
 
 ## Install Ubuntu on RaspberryPi
 [https://wiki.ubuntu.com](https://wiki.ubuntu.com/ARM/RaspberryPi)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UGSQ7nzVCs4" frameborder="0" allowfullscreen></iframe>
+[Installing Ubuntu 14.04 on a Raspberry Pi 2 (Over-clocked)](https://www.youtube.com/watch?v=UGSQ7nzVCs4)
 
 ## Set static ip
 [Linux Basics - Set A Static IP On Ubuntu](https://www.howtoforge.com/linux-basics-set-a-static-ip-on-ubuntu)
