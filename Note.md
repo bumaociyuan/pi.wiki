@@ -1,6 +1,7 @@
-# [Install Ubuntu on RaspberryPi](https://wiki.ubuntu.com/ARM/RaspberryPi)
+## [Change apt-get source](http://mirrors.163.com/.help/ubuntu.html)
+## [Install Ubuntu on RaspberryPi](https://wiki.ubuntu.com/ARM/RaspberryPi)
 
-# [Linux Basics - Set A Static IP On Ubuntu](https://www.howtoforge.com/linux-basics-set-a-static-ip-on-ubuntu)
+## [Linux Basics - Set A Static IP On Ubuntu](https://www.howtoforge.com/linux-basics-set-a-static-ip-on-ubuntu)
 
 ```
 $ sudo vi /etc/network/interfaces
