@@ -6,6 +6,9 @@
 * [https://wiki.ubuntu.com](https://wiki.ubuntu.com/ARM/RaspberryPi)
 * [Installing Ubuntu 14.04 on a Raspberry Pi 2 (Over-clocked)](https://www.youtube.com/watch?v=UGSQ7nzVCs4)
 
+## WIFI
+[Raspberry Pi树莓派无线网卡配置[多重方法备选]](http://blog.appdevp.com/archives/188)
+
 ## Set static ip
 [Linux Basics - Set A Static IP On Ubuntu](https://www.howtoforge.com/linux-basics-set-a-static-ip-on-ubuntu)
 ```
