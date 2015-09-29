@@ -20,3 +20,6 @@ iface eth0 inet static
 	netmask 255.255.255.0
 	gateway 192.168.1.1
 ```
+
+## Install golang
+[Building Go 1.5 on the Raspberry Pi](http://dave.cheney.net/2015/09/04/building-go-1-5-on-the-raspberry-pi)
