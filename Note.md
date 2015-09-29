@@ -25,4 +25,4 @@ iface eth0 inet static
 ```
 
 ## Install golang
-[Building Go 1.5 on the Raspberry Pi](http://dave.cheney.net/2015/09/04/building-go-1-5-on-the-raspberry-pi)
+[GVM](https://github.com/moovweb/gvm)
