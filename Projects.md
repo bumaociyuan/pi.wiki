@@ -1,5 +1,6 @@
 # BreakWall
 * [分享一个用树莓派+SS+ChinaDNS+bandwagon 做网关的帖子](http://blog.csdn.net/lostgdi/article/details/42643645)
+* [Raspberry Pi 翻墙网关配置](http://briteming.blogspot.com/2013/02/raspberry-pi_11.html)
 
 # Download
 * [树莓派做下载机，Aria2！](http://shumeipai.nxez.com/2014/07/01/raspberry-pi-do-download-machine-aria2.html)
