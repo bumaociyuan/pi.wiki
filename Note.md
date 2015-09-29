@@ -26,3 +26,6 @@ iface eth0 inet static
 
 ## Install golang
 [GVM](https://github.com/moovweb/gvm)
+
+## Mount driver
+[MOUNT AN SMB NETWORK DRIVE ON RASPBERRY PI](http://geeks.noeit.com/mount-an-smb-network-drive-on-raspberry-pi/)
