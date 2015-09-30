@@ -18,3 +18,6 @@ $ sudo vi /etc/ssh/sshd_config
 
 $ service ssh restart
 ```
+
+# Delete 
+[How To Add and Delete Users](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-an-ubuntu-14-04-vps)
