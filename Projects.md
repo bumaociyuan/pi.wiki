@@ -9,3 +9,4 @@
 
 # MediaCenter
 * [用树莓派建立家庭媒体中心](http://shumeipai.nxez.com/2013/09/11/family-media-center.html)
+* [树莓派学习笔记（5）：成功实现NAS家庭服务器（流媒体播放、文件共享及下载机）](http://www.cnblogs.com/xiaowuyi/p/4051238.html)
