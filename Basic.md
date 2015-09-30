@@ -3,3 +3,18 @@
 
 # Install
 [Raspbian 中国软件源](http://shumeipai.nxez.com/2013/08/31/raspbian-chinese-software-source.html)
+
+# Login with root
+
+```
+# Change root password
+$ sudo passwd root
+
+$ sudo vi /etc/ssh/sshd_config
+# `PermitRootLogin without-password`
+# Just below it, add the following line:
+# `PermitRootLogin yes`
+# Then restart SSH:
+
+$ service ssh restart
+```
