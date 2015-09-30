@@ -21,3 +21,13 @@ $ service ssh restart
 
 # Delete 
 [How To Add and Delete Users](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-an-ubuntu-14-04-vps)
+
+# SSH login time out
+```
+$ sudo vi /etc/ssh/sshd_config
+```
+```
+TCPKeepAlive yes
+ClientAliveCountMax 4
+ClientAliveInterval 15
+```
