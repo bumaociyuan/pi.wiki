@@ -29,3 +29,15 @@ iface eth0 inet static
 
 ## Mount driver
 [MOUNT AN SMB NETWORK DRIVE ON RASPBERRY PI](http://geeks.noeit.com/mount-an-smb-network-drive-on-raspberry-pi/)
+
+## 中文问题
+
+```
+$ vim /etc/environment
+```
+```
+PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games"
+LANG="zh_CN.UTF-8"
+LANGUAGE="zh_CN:zh:en_US:en"
+LC_ALL="en_US.UTF-8"
+```
