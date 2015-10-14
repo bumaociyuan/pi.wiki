@@ -4,6 +4,9 @@
 ```
 # 解决中文显示问题 
 $ mount -o iocharset=utf8 /dev/sda1 /samba
+
+# 取消挂载
+$ umount /dev/sda1
 ```
 
 `开机自动挂载`把 `mount -o iocharset=utf8 /dev/sda1 /samba`
