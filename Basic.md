@@ -12,6 +12,19 @@ $ umount /dev/sda1
 `开机自动挂载`把 `mount -o iocharset=utf8 /dev/sda1 /samba`
 加入 /etc/rc.local
 
+[samba中文乱码问题](http://sonice.blog.51cto.com/994545/230821/)
+```
+$ locale
+# 如果是utf8 
+$ vim /etc/samba/smb.conf
+
+# 在 global 加入下面
+#     display charset=utf8
+#     unix charset=utf8
+#     dos  charset=utf8
+
+```
+
 # Install
 [Raspbian 中国软件源](http://shumeipai.nxez.com/2013/08/31/raspbian-chinese-software-source.html)
 
