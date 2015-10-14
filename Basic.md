@@ -3,7 +3,7 @@
 
 ```
 # 解决中文显示问题
-mount -o iocharset=utf8 /dev/sda1 /samba
+$ mount -o iocharset=utf8 /dev/sda1 /samba
 ```
 
 # Install
