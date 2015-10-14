@@ -6,7 +6,7 @@
 $ mount -o iocharset=utf8 /dev/sda1 /samba
 ```
 
-把 `mount -o iocharset=utf8 /dev/sda1 /samba`
+`开机自动挂载`把 `mount -o iocharset=utf8 /dev/sda1 /samba`
 加入 /etc/rc.local
 
 # Install
