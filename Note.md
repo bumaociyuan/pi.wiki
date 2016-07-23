@@ -41,3 +41,13 @@ LANG="zh_CN.UTF-8"
 LANGUAGE="zh_CN:zh:en_US:en"
 LC_ALL="en_US.UTF-8"
 ```
+
+## 挂载ssd
+[树莓派使用外置SSD硬盘作主盘](http://www.yougam.com/topic/1086/)
+1. 准备一个SSD盘或者优盘，当然了如果你选了SSD盘作主盘这里肯定是需要一根USB连接线，以及一张装有树莓派系统可以正常启动树莓派机器的SD卡。
+2. 查看树莓派开机挂载设备的情况。cat /etc/fstab回车，可以看到SD卡两个分区，第二个mmcblk0p2是 挂载到 / 根分区的，意思就是SD卡的第二个分区就是根分区，我们就是要把这个分区里的所有东西一模一样的移到优盘上。
+3. 插入你的SSD盘或者优盘，由于我的是SSD盘，如果插上的话，供电不太稳定，所以，我这里把小风扇撤掉了，让出电来驱动SSD盘。树莓派3上发热量其实不高，而且我这里有散热片贴着。转入正题，插入之后我们暂时不要挂载。分区不要太复杂，整个SSD盘一个分区就好了，所以这里直接格式化SSD盘，创建ext4文件系统。命令：sudo mkfs.ext4 /dev/sda,然后执行sudo fdisk /dev/sda,进入fdisk后输入n新建一个分区，选p，然后w写入分区表并退出fdisk。
+4. 执行sudo nano /etc/fstab 打开fstab并把其中的/dev/mmcblk0p2改成/dev/sda1，Ctrl+x退出，回答Y，再回车保存退出，这步也可以再dd完成复制后再做。
+5. 使用dd命令把SD卡第二分区内容镜像复制到SSD硬盘的sda1。命令：sudo dd if=/dev/mmcblk0p2 of=/dev/sda1 回车执行，然后等着复制成功，需要一段比较长的时间，所以千万别急着拔出来。等到显示3行文字，最后一行写着类似“xxx bytes (x GB) copied, x.x s, x.x MB/s”字样提示就表示成功复制完成了。
+6. 修改启动项，命令：sudo nano /boot/cmdline.txt，将其中root=/dev/mmcblk0p2 修改为 root=/dev/sda1，同样的Ctrl+x退出，回答Y，再回车保存退出。
+7. 执行sudo reboot命令重启机器，执行df -h查看挂载和容量使用情况。如果容量和挂载的硬盘不一致的话，则执行sudo resize2fs /dev/sda1进行自动调整。
