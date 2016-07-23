@@ -51,3 +51,20 @@ LC_ALL="en_US.UTF-8"
 5. 使用dd命令把SD卡第二分区内容镜像复制到SSD硬盘的sda1。命令：sudo dd if=/dev/mmcblk0p2 of=/dev/sda1 回车执行，然后等着复制成功，需要一段比较长的时间，所以千万别急着拔出来。等到显示3行文字，最后一行写着类似“xxx bytes (x GB) copied, x.x s, x.x MB/s”字样提示就表示成功复制完成了。
 6. 修改启动项，命令：sudo nano /boot/cmdline.txt，将其中root=/dev/mmcblk0p2 修改为 root=/dev/sda1，同样的Ctrl+x退出，回答Y，再回车保存退出。
 7. 执行sudo reboot命令重启机器，执行df -h查看挂载和容量使用情况。如果容量和挂载的硬盘不一致的话，则执行sudo resize2fs /dev/sda1进行自动调整。
+
+
+```
+# 1. check which is the system partition
+$ cat /etc/fstab
+# result is
+# mmcblk0p2 mount on /
+
+
+# 2. check ssd is which file
+$ sudo fdisk -l
+# may be ssd is /dev/sdb
+
+# 3. copy system to ssd
+$ sudo dd if=/dev/mmcblk0p2 of=/dev/sdb1 
+
+```
