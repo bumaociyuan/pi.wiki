@@ -3,27 +3,16 @@
 * [http://wiki.ubuntu.org.cn](http://wiki.ubuntu.org.cn/%E6%BA%90%E5%88%97%E8%A1%A8)
 
 ```
-###### Ubuntu Main Repos
-deb http://archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse 
-deb-src http://archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse 
-
-###### Ubuntu Update Repos
-deb http://archive.ubuntu.com/ubuntu/ precise-security main restricted universe multiverse 
-deb http://archive.ubuntu.com/ubuntu/ precise-updates main restricted universe multiverse 
-deb http://archive.ubuntu.com/ubuntu/ precise-proposed main restricted universe multiverse 
-deb http://archive.ubuntu.com/ubuntu/ precise-backports main restricted universe multiverse 
-deb-src http://archive.ubuntu.com/ubuntu/ precise-security main restricted universe multiverse 
-deb-src http://archive.ubuntu.com/ubuntu/ precise-updates main restricted universe multiverse 
-deb-src http://archive.ubuntu.com/ubuntu/ precise-proposed main restricted universe multiverse 
-deb-src http://archive.ubuntu.com/ubuntu/ precise-backports main restricted universe multiverse 
-
-###### Ubuntu Partner Repo
-deb http://archive.canonical.com/ubuntu precise partner
-deb-src http://archive.canonical.com/ubuntu precise partner
-
-###### Ubuntu Extras Repo
-deb http://extras.ubuntu.com/ubuntu precise main
-deb-src http://extras.ubuntu.com/ubuntu precise main
+deb http://ports.ubuntu.com/ubuntu-ports/ trusty main restricted universe multiverse
+deb http://ports.ubuntu.com/ubuntu-ports/ trusty-security main restricted universe multiverse
+deb http://ports.ubuntu.com/ubuntu-ports/ trusty-updates main restricted universe multiverse
+deb http://ports.ubuntu.com/ubuntu-ports/ trusty-proposed main restricted universe multiverse
+deb http://ports.ubuntu.com/ubuntu-ports/ trusty-backports main restricted universe multiverse
+deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty main restricted universe multiverse
+deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-security main restricted universe multiverse
+deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-updates main restricted universe multiverse
+deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-proposed main restricted universe multiverse
+deb-src http://ports.ubuntu.com/ubuntu-ports/ trusty-backports main restricted universe multiverseain
 ```
 
 ## Install Ubuntu on RaspberryPi
