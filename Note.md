@@ -2,6 +2,30 @@
 * [网易](http://mirrors.163.com/.help/ubuntu.html)
 * [http://wiki.ubuntu.org.cn](http://wiki.ubuntu.org.cn/%E6%BA%90%E5%88%97%E8%A1%A8)
 
+```
+###### Ubuntu Main Repos
+deb http://archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse 
+deb-src http://archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse 
+
+###### Ubuntu Update Repos
+deb http://archive.ubuntu.com/ubuntu/ precise-security main restricted universe multiverse 
+deb http://archive.ubuntu.com/ubuntu/ precise-updates main restricted universe multiverse 
+deb http://archive.ubuntu.com/ubuntu/ precise-proposed main restricted universe multiverse 
+deb http://archive.ubuntu.com/ubuntu/ precise-backports main restricted universe multiverse 
+deb-src http://archive.ubuntu.com/ubuntu/ precise-security main restricted universe multiverse 
+deb-src http://archive.ubuntu.com/ubuntu/ precise-updates main restricted universe multiverse 
+deb-src http://archive.ubuntu.com/ubuntu/ precise-proposed main restricted universe multiverse 
+deb-src http://archive.ubuntu.com/ubuntu/ precise-backports main restricted universe multiverse 
+
+###### Ubuntu Partner Repo
+deb http://archive.canonical.com/ubuntu precise partner
+deb-src http://archive.canonical.com/ubuntu precise partner
+
+###### Ubuntu Extras Repo
+deb http://extras.ubuntu.com/ubuntu precise main
+deb-src http://extras.ubuntu.com/ubuntu precise main
+```
+
 ## Install Ubuntu on RaspberryPi
 * [https://wiki.ubuntu.com](https://wiki.ubuntu.com/ARM/RaspberryPi)
 * [Installing Ubuntu 14.04 on a Raspberry Pi 2 (Over-clocked)](https://www.youtube.com/watch?v=UGSQ7nzVCs4)
