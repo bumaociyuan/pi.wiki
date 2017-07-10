@@ -4,6 +4,19 @@
 * [智能翻墙: 树莓派 + shadowsocks](http://www.darkbull.net/article/fanqiang_through_raspberrypi/)
 * [Raspberry Pi 翻墙网关配置](http://yach.me/articles/obfsproxy+openvpn.html)
 
+`/etc/samba/smb.conf`
+
+```
+[share]
+        path = /samba
+        guest ok = yes
+        read only = no
+        browseable = yes
+        public = yes
+        writable = yes
+        create mask = 0700
+```
+
 # Download
 * [树莓派做下载机，Aria2！](http://shumeipai.nxez.com/2014/07/01/raspberry-pi-do-download-machine-aria2.html)
 * [用树莓派搭建BT下载服务器](http://shumeipai.nxez.com/2013/09/08/raspberry-pi-bt-download-servers.html)
