@@ -4,7 +4,7 @@
 * [智能翻墙: 树莓派 + shadowsocks](http://www.darkbull.net/article/fanqiang_through_raspberrypi/)
 * [Raspberry Pi 翻墙网关配置](http://yach.me/articles/obfsproxy+openvpn.html)
 
-`/etc/samba/smb.conf`
+Add following lines at last of `/etc/samba/smb.conf`
 
 ```
 [share]
